@@ -1,0 +1,36 @@
+;XComGame.int
+
+[MRSJ_ManualReveal X2AbilityTemplate]
+LocFriendlyName       = "Reveal"
+LocLongDescription    = "Orders that this unit reveal itself<Ability:MRSJ_RevealDescriptionEnd>."
+LocHelpText           = "Orders that this unit reveal itself<Ability:MRSJ_RevealDescriptionEnd>."
+LocPromotionPopupText = ""
+LocFlyOverText        = ""
+
+[MRSJ_UnitShootConcealed X2AbilityTemplate]
+LocFriendlyName       = "Shoot Concealed (Unit)"
+LocLongDescription    = "Orders this <Ability:MRSJ_StayConcealedUnit>unit to shoot during overwatch as long as the squad is revealed."
+LocHelpText           = "Orders this <Ability:MRSJ_StayConcealedUnit>unit to shoot during overwatch as long as the squad is revealed."
+LocPromotionPopupText = ""
+LocFlyOverText        = ""
+
+[MRSJ_UnitShootRevealed X2AbilityTemplate]
+LocFriendlyName       = "Shoot Revealed (Unit)"
+LocLongDescription    = "Orders this <Ability:MRSJ_StayConcealedUnit>unit to shoot during overwatch as long as it is revealed. (vanilla)"
+LocHelpText           = "Orders this <Ability:MRSJ_StayConcealedUnit>unit to shoot during overwatch as long as it is revealed. (vanilla)"
+LocPromotionPopupText = ""
+LocFlyOverText        = ""
+
+[MRSJ_SquadShootConcealed X2AbilityTemplate]
+LocFriendlyName       = "Shoot Concealed (Squad)"
+LocLongDescription    = "Orders the squad to shoot during overwatch."
+LocHelpText           = "Orders the squad to shoot during overwatch."
+LocPromotionPopupText = ""
+LocFlyOverText        = ""
+
+[MRSJ_SquadShootRevealed X2AbilityTemplate]
+LocFriendlyName       = "Shoot Revealed (Squad)"
+LocLongDescription    = "Orders the squad to shoot during overwatch if the squad is already revealed. (vanilla)"
+LocHelpText           = "Orders the squad to shoot during overwatch if the squad is already revealed. (vanilla)"
+LocPromotionPopupText = ""
+LocFlyOverText        = ""

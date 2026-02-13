@@ -1,0 +1,166 @@
+;WOTC_ManualReveal.int
+
+[X2TargetingMethod_MRSJ_ConfirmReveal]
+SquadTitle      = "Break Squad Concealment?"
+SquadBody       = "This will reveal your entire squad and activate the following pods:"
+ScamperTitle    = "Activate Enemy Pod?"
+ScamperBody     = "Revealing will activate the following pods:"
+ExposedTitle    = "Reveal Location?"
+ExposedBody     = "Activated enemies will learn your position and can hunt you down."
+UnseenOutro     = "\nNote: out-of-sight pod members are never counted above."
+StaysConcealed  = "\nNote: {COUNT} visible Phantom/Shadow/etc unit(s) omitted."
+StaysConcealed2 = "\nNote: Pods of {COUNT} visible Phantom/Shadow/etc unit(s) omitted."
+AcceptMessage   = "Reveal"
+CancelMessage   = "Cancel"
+Unknown         = "Unknown"
+Pod             = "Pod"
+WillDetect      = "Will detect"
+NoPodsActivate  = "None detected"
+NumZero         = "zero"
+NumOne          = "one"
+NumTwo          = "two"
+NumThree        = "three"
+NumFour         = "four"
+NumFive         = "five"
+NumSix          = "six"
+NumSeven        = "seven"
+NumEight        = "eight"
+NumNine         = "nine"
+NumTen          = "ten"
+
+[Utils]
+AndItsSquad   = "and its squad"
+StayConcealed = "stay-concealed"
+
+[MRSJ_UI_ShellListener]
+ConflictTitle  = "<font color='#bf1e2e'>Mod Conflict Detected</font>"
+ConflictBody   = "The following mod(s) conflict with <font color='#fdce2b'>[WOTC] Manual Reveal</font>'s overwatch toggles:<br/>{LIST}<br/><br/><font color='#fdce2b'>[WOTC] Manual Reveal</font>'s overwatch toggles are disabled until these mod(s) are deactivated."
+NeverShowAgain = "NEVER SHOW AGAIN"
+
+[X2Effect_MRSJ_ConcealedOverwatchNotify]
+FlyoverText = "Aim (Shoot Concealed)"
+
+[MRSJ_MCM_Screen]
+ManualReveal_iCountMethod_Label      = "Pod Count Method"
+ManualReveal_iCountMethod_Tip        = "Method for counting the members in each pod."
+ManualReveal_iCountMethod_Strings[0] = "Visible Members"
+ManualReveal_iCountMethod_Strings[1] = "All Members"
+
+ModName      = "Manual Reveal+"
+PageTitle    = "Manual Reveal+ - Mod Configuration Menu"
+Group1Header = "MANUAL REVEAL"
+Group1Label0 = "VISIBILITY"
+Group1Label1 = "PROMPTS"
+Group2Header = "SQUAD CONCEALED OVERWATCH TOGGLE"
+Group2Label0 = "VISIBILITY"
+Group2Label1 = "DEFAULT STATE & PERSISTENCE"
+Group2Label2 = "^ Default is restored on each mission start, if not persisting"
+Group2Label3 = "MISCELLANEOUS BEHAVIOR"
+Group2Label4 = "^ 'All units' forces everyone. 'Defer' lets units opt out for scouting."
+Group2Label5 = "NOTE: Only the squad toggle allows shooting while SQUAD concealed."
+Group2Label6 = "^ Makes the squad toggle also set all unit toggles."
+Group3Header = "UNIT CONCEALED OVERWATCH TOGGLE"
+Group3Label0 = "VISIBILITY"
+Group3Label1 = "DEFAULT STATE & PERSISTENCE"
+Group3Label2 = "^ Default is restored on each mission start, if not persisting"
+Group3Label3 = "MISCELLANEOUS BEHAVIOR"
+Group4Header = "SHOOT CONCEALED HIT PENALTY"
+Group4Label0 = "PURPOSE: Balance the advantage to level the playing field."
+Group4Label1 = "^ Positive values penalize hit, negative values increase hit."
+
+; == MANUAL REVEAL =======================================================================================================================
+ManualReveal_bEnableAbility_Label             = "Enable Manual Reveal Ability"
+ManualReveal_bEnableAbility_Tip               = "Adds an ability to manually reveal your squad during concealment."
+
+ManualReveal_iShowOnUnitsIndex_Label          = "Show Ability On"
+ManualReveal_iShowOnUnitsIndex_Tip            = "Controls which units display the Manual Reveal ability."
+ManualReveal_iShowOnUnitsIndex_Strings[0]     = "All Units"
+ManualReveal_iShowOnUnitsIndex_Strings[1]     = "Stay-Concealed Units Only"
+
+ManualReveal_bHideWhenUnitRevealed_Label      = "Hide When Unit Revealed"
+ManualReveal_bHideWhenUnitRevealed_Tip        = "Hides the Manual Reveal ability once the unit is no longer concealed."
+
+ManualReveal_bHideWhenSquadRevealed_Label     = "Hide When Squad Revealed"
+ManualReveal_bHideWhenSquadRevealed_Tip       = "Hides the Manual Reveal ability once the squad is no longer concealed."
+
+ManualReveal_bShowAnyPrompt_Label             = "Show Reveal Prompts"
+ManualReveal_bShowAnyPrompt_Tip               = "Displays warning prompts before revealing the squad or pods."
+
+ManualReveal_bShowSquadRevealPrompt_Label     = "Prompt: Squad Reveal"
+ManualReveal_bShowSquadRevealPrompt_Tip       = "While squad is concealed, show a confirmation prompt before revealing the entire squad."
+
+ManualReveal_bShowActivatePodPrompt_Label     = "Prompt: Pod Activation"
+ManualReveal_bShowActivatePodPrompt_Tip       = "Show a confirmation prompt whenever pods would be activated by Manual Reveal."
+
+ManualReveal_iCountMethodIndex_Label          = "Pod Count Method"
+ManualReveal_iCountMethodIndex_Tip            = "Method that the prompts use for counting the members in each pod."
+ManualReveal_iCountMethodIndex_Strings[0]     = "Only Visible Pod Members"
+ManualReveal_iCountMethodIndex_Strings[1]     = "All Pod Members"
+
+; == SQUAD OVERWATCH TOGGLE ==============================================================================================================
+SquadToggle_bEnableAbilities_Label            = "Enable Squad Toggle"
+SquadToggle_bEnableAbilities_Tip              = "Adds a squad-wide toggle ability to control overall concealment behavior."
+
+SquadToggle_bHideWhenSquadRevealed_Label      = "Hide When Squad Revealed"
+SquadToggle_bHideWhenSquadRevealed_Tip        = "Hides the Squad Toggle ability once the squad is revealed."
+
+SquadToggle_iDefaultStateIndex_Label          = "Default Toggle State"
+SquadToggle_iDefaultStateIndex_Tip            = "Default toggle state for the squad at mission start."
+SquadToggle_iDefaultStateIndex_Strings[0]     = "Shoot Revealed (Squad)"
+SquadToggle_iDefaultStateIndex_Strings[1]     = "Shoot Concealed (Squad)"
+
+SquadToggle_bPersists_Label                   = "Persist Toggle State"
+SquadToggle_bPersists_Tip                     = "Squad toggle state persists across missions (per-campaign memory)."
+
+SquadToggle_iParticipationRuleIndex_Label     = "Shoot Concealed Participation"
+SquadToggle_iParticipationRuleIndex_Tip       = "'All Units' forces everyone. 'Defer' lets units opt out for scouting."
+SquadToggle_iParticipationRuleIndex_Strings[0]= "All Units (mandatory)"
+SquadToggle_iParticipationRuleIndex_Strings[1]= "Defer to Unit Toggle (opt in)"
+
+SquadToggle_bPushToSquad_Label                = "Sync Unit Toggles to Squad Toggle"
+SquadToggle_bPushToSquad_Tip                  = "When Squad Toggle changes, automatically update all Unit Toggles to match."
+
+; == UNIT OVERWATCH TOGGLE ===============================================================================================================
+UnitToggle_bEnableAbilities_Label             = "Enable Unit Toggles"
+UnitToggle_bEnableAbilities_Tip               = "Adds per-unit toggle abilities to control individual concealment behavior."
+
+UnitToggle_iShowOnUnitsIndex_Label            = "Show Toggle On"
+UnitToggle_iShowOnUnitsIndex_Tip              = "Controls which units display the Unit Toggle ability."
+UnitToggle_iShowOnUnitsIndex_Strings[0]       = "All Units"
+UnitToggle_iShowOnUnitsIndex_Strings[1]       = "Stay-Concealed Units Only"
+
+UnitToggle_bHideWhenUnitRevealed_Label        = "Hide When Unit Revealed"
+UnitToggle_bHideWhenUnitRevealed_Tip          = "Hides a Unit's toggle ability once the unit is revealed."
+
+UnitToggle_iDefaultStateIndex_Label           = "Default Toggle State"
+UnitToggle_iDefaultStateIndex_Tip             = "Default toggle state for new units entering tactical missions."
+UnitToggle_iDefaultStateIndex_Strings[0]      = "Shoot Revealed (Unit)"
+UnitToggle_iDefaultStateIndex_Strings[1]      = "Shoot Concealed (Unit)"
+
+UnitToggle_bPersists_Label                    = "Persist Toggle State"
+UnitToggle_bPersists_Tip                      = "Unit toggle states persist across missions (per-soldier memory)."
+
+; == SHOOT CONCEALED PENALTY =============================================================================================================
+Penalty_bEnableAny_Label                      = "Enable Aim Penalties"
+Penalty_bEnableAny_Tip                        = "Applies aim penalties when shooting in overwatch while concealed."
+
+Penalty_iWalkingTarget_Label                  = "Penalty: Walking Target"
+Penalty_iWalkingTarget_Tip                    = "Aim penalty when shooting at a walking target."
+
+Penalty_iDashingTarget_Label                  = "Penalty: Dashing Target"
+Penalty_iDashingTarget_Tip                    = "Aim penalty when shooting at a dashing target."
+
+Penalty_iAdjustmentDiff0_Label                = "Penalty Adjustment: Rookie"
+Penalty_iAdjustmentDiff0_Tip                  = "Difficulty adjustment for Rookie difficulty."
+
+Penalty_iAdjustmentDiff1_Label                = "Penalty Adjustment: Veteran"
+Penalty_iAdjustmentDiff1_Tip                  = "Difficulty adjustment for Veteran difficulty."
+
+Penalty_iAdjustmentDiff2_Label                = "Penalty Adjustment: Commander"
+Penalty_iAdjustmentDiff2_Tip                  = "Difficulty adjustment for Commander difficulty."
+
+Penalty_iAdjustmentDiff3_Label                = "Penalty Adjustment: Legend"
+Penalty_iAdjustmentDiff3_Tip                  = "Difficulty adjustment for Legend difficulty."
+
+Penalty_bShowFlyover_Label                    = "Show Penalty Flyover"
+Penalty_bShowFlyover_Tip                      = "Displays a soldier UI flyover message when penalties are applied."

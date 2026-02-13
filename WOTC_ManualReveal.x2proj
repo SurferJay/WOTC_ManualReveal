@@ -1,0 +1,197 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Default" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Guid>ff194ea2-1e04-4cab-a052-59d1db30c06d</Guid>
+    <Name>WOTC_ManualReveal</Name>
+    <Description>This mod adds an ability that allows manually revealing a unit.</Description>
+    <SteamPublishID>0</SteamPublishID>
+    <AssemblyName>WOTC_ManualReveal</AssemblyName>
+    <RootNamespace>WOTC_ManualReveal</RootNamespace>
+    <ProjectGuid>{ccdc0e48-718c-4cce-85f8-be96d53fdc94}</ProjectGuid>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="Config\" />
+    <Folder Include="Config\Base\" />
+    <Folder Include="Localization\" />
+    <Folder Include="Src\" />
+    <Folder Include="Content\" />
+    <Folder Include="ContentForCook\" />
+    <Folder Include="Src\ModConfigMenuAPI\" />
+    <Folder Include="Src\ModConfigMenuAPI\Classes\" />
+    <Folder Include="Src\WOTC_ManualReveal\" />
+    <Folder Include="Src\WOTC_ManualReveal\Classes\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Config\XComCommanderHUD.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComManualReveal.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Config\XComOverwatchAbilitiesToPatch.ini">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\WOTC_ManualReveal.chn">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\WOTC_ManualReveal.cht">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\WOTC_ManualReveal.deu">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\WOTC_ManualReveal.esn">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\WOTC_ManualReveal.fra">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\WOTC_ManualReveal.ita">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\WOTC_ManualReveal.jpn">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\WOTC_ManualReveal.kor">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\WOTC_ManualReveal.pol">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\WOTC_ManualReveal.rus">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\XComGame.chn">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\XComGame.cht">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\XComGame.deu">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\XComGame.esn">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\XComGame.fra">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\XComGame.ita">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\XComGame.jpn">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\XComGame.kor">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\XComGame.pol">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Localization\XComGame.rus">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="ReadMe.txt" />
+    <Content Include="ModPreview.jpg" />
+    <Content Include="ContentOptions.json" />
+    <Content Include="Config\Base\XComEditor.ini" />
+    <Content Include="Config\Base\XComEngine.ini" />
+    <Content Include="Config\Base\XComGame.ini" />
+    <Content Include="Localization\XComGame.int" />
+    <Content Include="Localization\WOTC_ManualReveal.int" />
+    <Content Include="Src\extra_globals.uci">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTC_ManualReveal\Classes\MRSJ_MCM_Defaults.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTC_ManualReveal\Classes\MRSJ_MCM_Screen.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTC_ManualReveal\Classes\MRSJ_MCM_ScreenListener.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTC_ManualReveal\Classes\MRSJ_UI_ShellListener.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTC_ManualReveal\Classes\Utils.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTC_ManualReveal\Classes\X2Ability_MRSJ_AbilitySet.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTC_ManualReveal\Classes\X2Condition_CHConditionWrapper.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTC_ManualReveal\Classes\X2Condition_MRSJ_RuntimeEvaluator.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTC_ManualReveal\Classes\X2DLCInfo_WOTC_ManualReveal.uc" />
+    <Content Include="Src\WOTC_ManualReveal\Classes\X2Effect_MRSJ_ConcealedOverwatchNotify.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTC_ManualReveal\Classes\X2Effect_MRSJ_ConcealedOverwatchPenalty.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTC_ManualReveal\Classes\X2Effect_MRSJ_SetSquadToggleState.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTC_ManualReveal\Classes\X2EventListener_ManualReveal.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTC_ManualReveal\Classes\X2TargetingMethod_MRSJ_ConfirmReveal.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTC_ManualReveal\Classes\XComGameState_MRSJ_SquadToggle.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ModConfigMenuAPI\Classes\MCM_API.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ModConfigMenuAPI\Classes\MCM_API_Button.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ModConfigMenuAPI\Classes\MCM_API_Checkbox.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ModConfigMenuAPI\Classes\MCM_API_Dropdown.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ModConfigMenuAPI\Classes\MCM_API_Instance.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ModConfigMenuAPI\Classes\MCM_API_Label.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ModConfigMenuAPI\Classes\MCM_API_Setting.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ModConfigMenuAPI\Classes\MCM_API_SettingsGroup.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ModConfigMenuAPI\Classes\MCM_API_SettingsPage.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ModConfigMenuAPI\Classes\MCM_API_Slider.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ModConfigMenuAPI\Classes\MCM_API_Spinner.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ModConfigMenuAPI\Classes\MCM_OptionsScreen.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ModConfigMenuAPI\MCM_API_CfgHelpers.uci">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\ModConfigMenuAPI\MCM_API_Includes.uci">
+      <SubType>Content</SubType>
+    </Content>
+  </ItemGroup>
+  <PropertyGroup>
+    <SolutionRoot>$(MSBuildProjectDirectory)\..\</SolutionRoot>
+    <ScriptsDir>$(SolutionRoot).scripts\\</ScriptsDir>
+    <BuildCommonRoot>$(ScriptsDir)X2ModBuildCommon\</BuildCommonRoot>
+  </PropertyGroup>
+  <Import Project="$(BuildCommonRoot)XCOM2.targets" />
+</Project>

@@ -1,0 +1,11 @@
+`define CAPS(VarName) class'UIUtilities_Text'.static.CapsCheckForGermanScharfesS(`VarName)
+`define CENTER(VarName) ("<p align='center'>" $ `VarName $ "</p>")
+`define YELLOW(VarName) class'UIUtilities_Text'.static.GetColoredText(`VarName, eUIState_Warning)
+`define BEIGE(VarName) class'UIUtilities_Text'.static.GetColoredText(`VarName, eUIState_Header)
+`define GREEN(VarName) class'UIUtilities_Text'.static.GetColoredText(`VarName, eUIState_Good)
+
+`define Utils class'Utils'.static
+`define UnitToggleTag 'MRSJ_AllowPhantomOverwatch'
+
+`define GET_MCM_DFLT(VARNAME) class'MRSJ_MCM_Defaults'.default.`{VARNAME}
+`define GET_SCR_DFLT(VARNAME) class'MRSJ_MCM_Screen'.default.`{VARNAME}
